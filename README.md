@@ -213,7 +213,7 @@ Algumas funcionalidades que podem ser adicionadas futuramente:
 📑 Paginação de produtos
 🏷️ Gerenciamento avançado de categorias
 👨‍💻 Autor
-Danilo José Dorella Neto
+Guilherme Felberque
 
 Projeto desenvolvido para fins acadêmicos e de aprendizado em desenvolvimento de sistemas.
 
